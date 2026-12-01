@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Bodensee-Pegel – Wasserstand, Temperatur &amp; Widgets | SeaScript</title>
+  <meta name="description" content="Bodensee-Pegel (com.bodensee.widget): Aktueller Wasserstand, Wassertemperatur, Brücken-Durchfahrtshöhen, Sturmwarnungen und 1×1-/Standard-Widgets für den Bodensee.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/seascript-favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link">
+        <img src="../assets/icons/seascript-favicon.svg" alt="" class="brand-logo" width="42" height="42">
+        <span>
+          <span class="brand-title">SeaScript</span>
+          <span class="brand-tag">Privates Hobbyprojekt · Konstanz</span>
+        </span>
+      </a>
+      <nav aria-label="Hauptmenü">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Startseite</a></li>
+          <li><a href="index.html" class="nav-link" aria-current="page">Bodensee-Pegel</a></li>
+          <li><a href="privacy.html" class="nav-link">App-Datenschutz</a></li>
+          <li><a href="../impressum.html" class="nav-link">Impressum</a></li>
+          <li><a href="../privacy.html" class="nav-link">Website-Datenschutz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Brotkrumen">
+      <ol>
+        <li><a href="../index.html">Startseite</a></li>
+        <li aria-current="page">Bodensee-Pegel</li>
+      </ol>
+    </nav>
+
+    <section class="hero-card" aria-labelledby="main-content">
+      <div class="hero-grid">
+        <div>
+          <div class="app-card-head">
+            <img src="../assets/icons/bodensee-pegel.svg" alt="Bodensee-Pegel App-Icon" class="app-icon app-icon--lg" width="72" height="72">
+            <div>
+              <span class="badge badge--green">Version 1.5.0 (Build 10) · Android</span>
+              <h1 id="main-content" tabindex="-1">Bodensee-Pegel</h1>
+              <p class="app-meta">Package: <code>com.bodensee.widget</code> · Kostenlos &amp; werbefrei</p>
+            </div>
+          </div>
+          <p class="lead-text">
+            Schlanke Android-App samt 1×1-Slim-Widget und responsivem Standard-Widget für den aktuellen <strong>Wasserstand in Konstanz</strong>, weitere Bodensee-Pegelstationen, Wassertemperatur, Brücken-Durchfahrtshöhen und Sturmwarnungen – direkt auf Basis amtlicher Open-Data-Schnittstellen.
+          </p>
+          <ul class="badge-row" role="list">
+            <li class="badge badge--brand">Jetpack Glance Widgets</li>
+            <li class="badge badge--teal">Strikte HTTPS-Policy</li>
+            <li class="badge">Kein Konto / Kein Tracking</li>
+          </ul>
+          <div class="notice-box">
+            <strong>Privates Hobbyprojekt:</strong> Entwickelt für Wassersportler und Bodensee-Interessierte mit Unterstützung von <strong>Antigravity</strong> und <strong>Google Gemini</strong> – komplett kostenfrei, werbefrei und ohne eigene Server.
+          </div>
+          <div class="actions-row">
+            <a href="privacy.html" class="btn btn--primary">Datenschutzerklärung Bodensee-Pegel</a>
+            <a href="../index.html#unterstuetzung" class="btn btn--secondary">Spende ein Bier</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Technische Eckdaten</h2>
+          <ul>
+            <li><strong>App-Name:</strong> Bodensee-Pegel (<code>com.bodensee.widget</code>)</li>
+            <li><strong>Plattform:</strong> Android (ab Android 8.0 / API 26, Target SDK 35)</li>
+            <li><strong>Technologie:</strong> Kotlin, Jetpack Compose, Material 3, Jetpack Glance, WorkManager, OkHttp</li>
+            <li><strong>Berechtigungen:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, optional <code>POST_NOTIFICATIONS</code></li>
+            <li><strong>Cloud-Backup:</strong> Deaktiviert (<code>android:allowBackup="false"</code>)</li>
+            <li><strong>Sprachen:</strong> Deutsch &amp; Englisch</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="features-heading">
+      <h2 id="features-heading">Funktionen im Überblick</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Live-Pegel &amp; Historie</h3>
+          <p>
+            Aktueller Wasserstand am Pegel Konstanz sowie weiterer Stationen (Romanshorn, Bregenz, Berlingen, Seerhein Gottlieben, Neuhausen) inklusive Vortag- und Vorjahresvergleich sowie historischer Tageseinordnung (1864–2024).
+          </p>
+        </article>
+        <article class="card">
+          <h3>Wassertemperatur &amp; Zuflüsse</h3>
+          <p>
+            Aktuelle Wassertemperatur (1 m Tiefe) für Obersee/Konstanz und Untersee über die Eawag Alplakes API sowie Zu- und Abflussbilanz (Alpenrhein, Vorarlberger Zuflüsse, Goldach, Salmsacher Aach).
+          </p>
+        </article>
+        <article class="card">
+          <h3>Brücken-Durchfahrtshöhen</h3>
+          <p>
+            Automatische Berechnung der freien Durchfahrtshöhen auf Basis des Pegels Konstanz für Rheinbrücke Konstanz (links/mittig/rechts), Fahrradbrücke Konstanz, Schänzlebrücke und Lindau Kleiner See.
+          </p>
+        </article>
+        <article class="card">
+          <h3>1×1 &amp; Responsive Widgets</h3>
+          <p>
+            Ultra-kompaktes 1×1-Slim-Widget (Pegel &amp; Temperatur) sowie dynamisches Standard-Widget (2×1, 2×2, 4×2+) in den Designs <em>100 % Transparent</em>, <em>System (Auto)</em>, <em>Hell</em> und <em>Dunkel</em>.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Pegelwarnung &amp; Live-Status</h3>
+          <p>
+            Konfigurierbarer Grenzwert in Zentimetern (Tiefgang / Niedrigwasser) mit einmaliger Push-Benachrichtigung bei Unterschreitung (inkl. automatischer Rücksetzung) sowie optionaler stummer Live-Benachrichtigung.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Wetter &amp; Sturmwarnungen</h3>
+          <p>
+            Aktuelle Wetterdaten und Bodensee-Sturmwarnungen (West/Mitte/Ost) über DWD Open Data / BrightSky – anhand fester Seekarten- und Stationskoordinaten, ganz ohne GPS-Abfrage deines Standorts.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="shots-heading">
+      <h2 id="shots-heading">Einblicke in die App</h2>
+      <p class="section-lead">
+        Für Bodensee-Pegel liegen im Repository aktuell noch keine exportierten Store-Screenshots vor. Nachfolgend sind die vorgesehenen Ablagepfade für die späteren App-Screenshots vorbereitet:
+      </p>
+      <div class="grid-2">
+        <figure class="shot-card">
+          <div class="phone-frame">
+            <div class="mockup-placeholder">
+              <span class="mockup-badge">Platzhalter · Dashboard</span>
+              <div>
+                <strong>Pegel Konstanz, Temperatur &amp; Durchfahrtshöhen</strong>
+                <p>Zeigt Live-Wasserstand, Abweichung zum langjährigen Mittel, Wassertemperatur und Brücken-Durchfahrtshöhen.</p>
+              </div>
+              <span class="mockup-file">seascript-web/bodensee-pegel/screenshots/01-dashboard.png</span>
+            </div>
+          </div>
+          <figcaption>
+            <strong>Dashboard-Ansicht</strong>
+            Pegelwerte, Zu-/Abflüsse, Wetter- und Sturmwarnungskarte im Material-3-Design.
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card">
+          <div class="phone-frame">
+            <div class="mockup-placeholder">
+              <span class="mockup-badge">Platzhalter · Widgets</span>
+              <div>
+                <strong>1×1 Slim-Widget &amp; Standard-Widget</strong>
+                <p>Homescreen-Widgets mit Jetpack Glance in Transparent-, Hell-, Dunkel- und System-Darstellung.</p>
+              </div>
+              <span class="mockup-file">seascript-web/bodensee-pegel/screenshots/02-widgets.png</span>
+            </div>
+          </div>
+          <figcaption>
+            <strong>Homescreen-Widgets</strong>
+            1×1-Kompaktansicht sowie dynamisches 2×1-/2×2-/4×2-Widget mit Direkt-Aktualisierung.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Amtliche Open-Data-Quellen &amp; Lizenzen</h2>
+      <div class="prose-card">
+        <div class="table-wrap">
+          <table>
+            <caption>Verwendete öffentliche Datenquellen (strikte HTTPS-Verbindungen gemäß <code>network_security_config.xml</code>)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Datenquelle</th>
+                <th scope="col">Abgerufene Daten</th>
+                <th scope="col">Lizenz / Hinweis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>WSV PEGELONLINE</strong> (<code>pegelonline.wsv.de</code>)</td>
+                <td>Pegel Konstanz &amp; Konstanz-Rhein</td>
+                <td>Datenlizenz Deutschland – Zero – Version 2.0 (<code>dl-de/zero-2.0</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>BAFU Schweiz</strong> (<code>data.bafu.admin.ch</code>)</td>
+                <td>Romanshorn, Berlingen, Neuhausen, Alpenrhein, Goldach, Salmsacher Aach</td>
+                <td>Open Government Data (OGD) Schweiz</td>
+              </tr>
+              <tr>
+                <td><strong>Land Vorarlberg VOWIS</strong> (<code>vowis.vorarlberg.at</code>)</td>
+                <td>Pegel Bregenz, historische Tagesstatistik (1864–2024) &amp; Vorarlberger Zuflüsse</td>
+                <td>Creative Commons Namensnennung 4.0 (<code>CC BY 4.0</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>Kanton Thurgau</strong> (<code>data.tg.ch</code>)</td>
+                <td>Seerhein Gottlieben</td>
+                <td><code>CC0 1.0</code> Universal</td>
+              </tr>
+              <tr>
+                <td><strong>Eawag Alplakes API</strong> (<code>alplakes-api.eawag.ch</code>)</td>
+                <td>Wassertemperatur (1 m Tiefe, 1D-Simstrat-Modell) Obersee &amp; Untersee</td>
+                <td><code>CC BY 4.0</code></td>
+              </tr>
+              <tr>
+                <td><strong>DWD Open Data via BrightSky</strong> (<code>api.brightsky.dev</code>)</td>
+                <td>Wetter &amp; Sturmwarnungen (feste Seekoordinaten)</td>
+                <td>DWD (<code>CC BY 4.0</code> / GeoNutzV) &amp; BrightSky (<code>MIT</code>)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="notice-box notice-box--amber">
+          <p>
+            <strong>Unabhängigkeits- &amp; Sicherheitshinweis:</strong> Bodensee-Pegel ist eine inoffizielle, private App ohne Auftrag oder Verbindung zu den genannten Behörden und Instituten. Alle Werte dienen ausschließlich der unverbindlichen Information und ersetzen keine amtlichen Bekanntmachungen oder nautische Navigation (alle Angaben ohne Gewähr).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="support-contact-heading">
+      <h2 id="support-contact-heading">Support &amp; Datenschutz</h2>
+      <div class="card">
+        <p>
+          Bei Fragen, Fehlermeldungen oder Hinweisen zu Messstationen erreichst du mich direkt per E-Mail unter <a href="mailto:SteffenMatthias89@gmail.com">SteffenMatthias89@gmail.com</a>.
+        </p>
+        <div class="actions-row">
+          <a href="privacy.html" class="btn btn--primary">Zur Datenschutzerklärung</a>
+          <a href="../index.html#apps" class="btn btn--secondary">Alle SeaScript-Apps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 SeaScript · Bodensee-Pegel · Steffen Matthias, Konstanz</p>
+      <nav aria-label="Fußzeile">
+        <ul class="footer-nav">
+          <li><a href="../index.html">Startseite</a></li>
+          <li><a href="privacy.html">App-Datenschutz</a></li>
+          <li><a href="../impressum.html">Impressum</a></li>
+          <li><a href="../privacy.html">Website-Datenschutz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

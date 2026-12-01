@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Datenschutzerklärung ImmoFlow | SeaScript</title>
+  <meta name="description" content="DSGVO- und Google-Play-konforme Datenschutzerklärung für die Android-App ImmoFlow (com.seascript.immoflow).">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/seascript-favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link">
+        <img src="../assets/icons/seascript-favicon.svg" alt="" class="brand-logo" width="42" height="42">
+        <span>
+          <span class="brand-title">SeaScript</span>
+          <span class="brand-tag">Privates Hobbyprojekt · Konstanz</span>
+        </span>
+      </a>
+      <nav aria-label="Hauptmenü">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Startseite</a></li>
+          <li><a href="index.html" class="nav-link">ImmoFlow</a></li>
+          <li><a href="privacy.html" class="nav-link" aria-current="page">App-Datenschutz</a></li>
+          <li><a href="../impressum.html" class="nav-link">Impressum</a></li>
+          <li><a href="../privacy.html" class="nav-link">Website-Datenschutz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Brotkrumen">
+      <ol>
+        <li><a href="../index.html">Startseite</a></li>
+        <li><a href="index.html">ImmoFlow</a></li>
+        <li aria-current="page">Datenschutzerklärung</li>
+      </ol>
+    </nav>
+
+    <article class="prose-card">
+      <h1 id="main-content" tabindex="-1">Datenschutzerklärung: ImmoFlow</h1>
+      <p class="lead-text">
+        Stand: Dezember 2026 · Gilt für die Android-App <strong>ImmoFlow</strong> (Package-Name: <code>com.seascript.immoflow</code>, Version 1.5.0).
+      </p>
+
+      <section class="prose-section">
+        <h2>1. Verantwortlicher</h2>
+        <p>
+          <strong>Steffen Matthias</strong><br>
+          Ruppanerstraße 15, 78464 Konstanz, Deutschland<br>
+          E-Mail: <a href="mailto:SteffenMatthias89@gmail.com">SteffenMatthias89@gmail.com</a>
+        </p>
+      </section>
+
+      <section class="prose-section">
+        <h2>2. Kurzfassung für Google Play Datensicherheit</h2>
+        <p>
+          ImmoFlow arbeitet nach dem Prinzip <strong>Offline-First</strong>. Es werden keine eigenen SeaScript-Server betrieben und keine Analyse- oder Werbe-SDKs eingesetzt.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption>Übersicht der Datenverarbeitung in ImmoFlow</caption>
+            <thead>
+              <tr>
+                <th scope="col">Datenkategorie</th>
+                <th scope="col">Verarbeitung &amp; Speicherort</th>
+                <th scope="col">Weitergabe / Cloud-Zugriff</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Immobiliendaten (Objekte, Einheiten, Mieten, Darlehen, Buchungen, Mieternamen, Steuerparameter)</td>
+                <td>Lokal in einer privaten Room-SQLite-Datenbank auf dem Gerät; <code>allowBackup="false"</code> &amp; <code>dataExtractionRules</code> schließen Cloud-Backup &amp; Geräte-Transfer aus.</td>
+                <td>Ohne aktive Google-Verbindung keine Weitergabe. Bei optionalem Opt-in: Speicherung als <code>immoflow_backup.yaml</code> in deinem eigenen Google Drive (Scope <code>drive.file</code>).</td>
+              </tr>
+              <tr>
+                <td>Beleg-Fotos, PDFs, ZUGFeRD/XRechnung-XML &amp; Excel-Dateien (<code>.xlsx</code>)</td>
+                <td>Lokaler Import/Scan und lokale On-Device-Auswertung; kein Upload an fremde OCR-Server.</td>
+                <td>Optionaler Upload ausschließlich in den Ordner <code>/ImmoFlow/[Objekt]/</code> in deinem eigenen Google Drive.</td>
+              </tr>
+              <tr>
+                <td>Google-Kontodaten (Name, E-Mail, Avatar, Konto-ID <code>sub</code>)</td>
+                <td>Nur bei aktivem Sign-In über Google Credential Manager zur Anzeige des angemeldeten Kontos und zur Zuordnung der Drive-Sicherung.</td>
+                <td>OAuth-Authentifizierung direkt mit Google LLC; kein Transfer an SeaScript-Server.</td>
+              </tr>
+              <tr>
+                <td>Objektadressen beim Geocoding</td>
+                <td>Auf Wunsch zur Kartendarstellung (primär Android <code>Geocoder</code>, Fallback OpenStreetMap Nominatim; manuelle Eingabe möglich).</td>
+                <td>Nur die eingegebene Objektadresse (kein GPS-Standort des Nutzers) an den System-Geocoder bzw. Nominatim.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <h2>3. Deklarierte Berechtigungen (<code>AndroidManifest.xml</code>)</h2>
+        <ul>
+          <li><code>android.permission.INTERNET</code> und <code>android.permission.ACCESS_NETWORK_STATE</code>: Benötigt für das optionale Google-Drive-Backup/Restore sowie den optionalen Adress-Geocoder-Fallback (OpenStreetMap Nominatim).</li>
+          <li><code>android.permission.CAMERA</code> (optional, <code>android:required="false"</code>): Wird ausschließlich dann angefordert, wenn Sie den integrierten CameraX-Beleg-Scanner (oder die Fotoaufnahme) zum Scannen von Rechnungen und Dokumenten aktivieren.</li>
+          <li><code>android.permission.POST_NOTIFICATIONS</code> (optional ab Android 13): Wird nur angefordert, wenn Sie lokale Benachrichtigungen des Fristen-Radars (über Android <strong>WorkManager</strong>) aktivieren.</li>
+        </ul>
+        <p>
+          <strong>Zero-Trust-Geräteschutz:</strong> Sowohl <code>android:allowBackup="false"</code> als auch <code>dataExtractionRules</code> (Ausschluss von <code>root</code>, <code>file</code>, <code>database</code> und <code>sharedpref</code>) verhindern, dass lokale Immobilien- oder Mieterdaten automatisch über das Android-Systembackup oder bei einem Gerätewechsel übertragen werden.
+        </p>
+      </section>
+
+      <section class="prose-section">
+        <h2>4. Eingesetzte SDKs &amp; lokale Auswertung</h2>
+        <ul>
+          <li><strong>On-Device Texterkennung (Google ML Kit Text Recognition):</strong> Die OCR-Auswertung gescannter Belege und Fotos erfolgt zu <strong>100 % lokal auf dem Endgerät</strong>. Es werden keine Belegbilder oder -texte an externe Cloud-KI- oder OCR-Server gesendet.</li>
+          <li><strong>Lokale Parser &amp; Importe:</strong> ZUGFeRD-/XRechnung-XML-Dateien, PDFs sowie Excel-Arbeitsmappen (<code>.xlsx</code> über Android <code>OpenDocument</code>) werden vollständig lokal auf dem Smartphone verarbeitet.</li>
+          <li><strong>Google Sign-In &amp; Google Drive REST API v3 (optional):</strong> Die Anmeldung erfolgt über Android <strong>Credential Manager</strong> und den Google <strong>AuthorizationClient</strong> (<code>play-services-auth</code> / <code>googleid</code>). ImmoFlow fordert ausschließlich den eingeschränkten Scope <code>https://www.googleapis.com/auth/drive.file</code> an. Dadurch erhält die App nur Zugriff auf Dateien und Ordner, die sie selbst angelegt hat (<code>immoflow_backup.yaml</code> und <code>/ImmoFlow/</code>), niemals auf andere Dateien in Ihrem Google Drive. Die Übertragung erfolgt per Retrofit/OkHttp direkt über HTTPS an <code>www.googleapis.com</code>.</li>
+          <li><strong>Adress-Geocodierung (<code>AddressGeocoder</code>):</strong> Beim Anlegen oder Aktualisieren von Objektkoordinaten nutzt die App zunächst den nativen Android <code>Geocoder</code> des Betriebssystems. Nur wenn dieser kein Ergebnis liefert, erfolgt ein Fallback-Abruf über die öffentliche <strong>OpenStreetMap Nominatim API</strong> (<code>https://nominatim.openstreetmap.org/</code>, User-Agent <code>ImmoFlow-Android/1.0</code>). Dabei wird ausschließlich die eingegebene Objektadresse übermittelt – <strong>kein GPS-Standort des Nutzers</strong>. Alternativ können Koordinaten jederzeit manuell eingetragen werden.</li>
+        </ul>
+        <p>
+          ImmoFlow betreibt <strong>keine eigenen SeaScript-Server</strong> und bindet keinerlei Werbe-, Tracking- oder Analyse-SDKs ein.
+        </p>
+      </section>
+
+      <section class="prose-section">
+        <h2>5. Rechtsgrundlagen der Verarbeitung</h2>
+        <ul>
+          <li>Lokale Speicherung, OCR, Fristen-Radar und optionale Synchronisation mit Ihrem Google Drive: <strong>Art. 6 Abs. 1 lit. b DSGVO</strong> (Bereitstellung der von Ihnen genutzten App-Funktionen) bzw. Ihre Einwilligung bei der OAuth-Freigabe (<strong>Art. 6 Abs. 1 lit. a DSGVO</strong>).</li>
+          <li>Optionaler Geocoding-Fallback über OpenStreetMap Nominatim auf Ihre Eingabe hin: <strong>Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO</strong> (Darstellung der Objektposition auf der Karte).</li>
+        </ul>
+      </section>
+
+      <section class="prose-section">
+        <h2>6. Löschung, Trennung &amp; Widerruf</h2>
+        <ul>
+          <li><strong>Google-Drive-Verbindung trennen:</strong> Sie können die Verknüpfung jederzeit in den Einstellungen von ImmoFlow trennen („Verbindung trennen“). Dabei werden die lokalen Sitzungstokens und Sync-Metadaten zurückgesetzt; Ihre lokal gespeicherten Daten bleiben erhalten.</li>
+          <li><strong>OAuth-Berechtigung im Google-Konto widerrufen:</strong> Unter <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a> (<em>Google-Konto → Sicherheit → Drittanbieter-Apps mit Kontozugriff</em>) können Sie ImmoFlow den Zugriff jederzeit entziehen.</li>
+          <li><strong>Dateien in Google Drive löschen:</strong> Die Sicherungsdatei <code>immoflow_backup.yaml</code> sowie den Ordner <code>/ImmoFlow/</code> können Sie jederzeit selbst in Ihrem Google Drive löschen.</li>
+          <li><strong>Lokale App-Daten löschen:</strong> Über die Android-Systemeinstellungen (<em>Apps → ImmoFlow → Speicher &amp; Cache → Speicherinhalt löschen</em>) oder durch Deinstallation der App werden alle lokalen Datenbank- und Cache-Daten restlos entfernt.</li>
+        </ul>
+      </section>
+
+      <section class="prose-section">
+        <h2>7. Ihre Betroffenenrechte</h2>
+        <p>
+          Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO), Datenübertragbarkeit (Art. 20 DSGVO), Widerspruch (Art. 21 DSGVO) sowie Widerruf erteilter Einwilligungen (Art. 7 Abs. 3 DSGVO). Da Ihre Daten ausschließlich lokal auf Ihrem Gerät bzw. in Ihrem eigenen Google Drive liegen, haben Sie direkte Kontrolle über alle Inhalte. Kontakt für Datenschutzanfragen: <a href="mailto:SteffenMatthias89@gmail.com">SteffenMatthias89@gmail.com</a>.
+        </p>
+        <p>
+          Beschwerderecht gemäß Art. 77 DSGVO besteht bei einer Datenschutz-Aufsichtsbehörde, z. B. beim <strong>Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg (LfDI BW)</strong>, Lautenschlagerstraße 20, 70173 Stuttgart (<a href="https://www.baden-wuerttemberg.datenschutz.de" rel="noopener noreferrer">www.baden-wuerttemberg.datenschutz.de</a>).
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 SeaScript · ImmoFlow · Steffen Matthias, Konstanz</p>
+      <nav aria-label="Fußzeile">
+        <ul class="footer-nav">
+          <li><a href="../index.html">Startseite</a></li>
+          <li><a href="index.html">App-Übersicht</a></li>
+          <li><a href="../impressum.html">Impressum</a></li>
+          <li><a href="../privacy.html">Website-Datenschutz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

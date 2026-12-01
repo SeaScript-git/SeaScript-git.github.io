@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Datenschutzerklärung Bodensee-Pegel | SeaScript</title>
+  <meta name="description" content="DSGVO- und Google-Play-konforme Datenschutzerklärung für die Android-App Bodensee-Pegel (com.bodensee.widget).">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/seascript-favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link">
+        <img src="../assets/icons/seascript-favicon.svg" alt="" class="brand-logo" width="42" height="42">
+        <span>
+          <span class="brand-title">SeaScript</span>
+          <span class="brand-tag">Privates Hobbyprojekt · Konstanz</span>
+        </span>
+      </a>
+      <nav aria-label="Hauptmenü">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Startseite</a></li>
+          <li><a href="index.html" class="nav-link">Bodensee-Pegel</a></li>
+          <li><a href="privacy.html" class="nav-link" aria-current="page">App-Datenschutz</a></li>
+          <li><a href="../impressum.html" class="nav-link">Impressum</a></li>
+          <li><a href="../privacy.html" class="nav-link">Website-Datenschutz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Brotkrumen">
+      <ol>
+        <li><a href="../index.html">Startseite</a></li>
+        <li><a href="index.html">Bodensee-Pegel</a></li>
+        <li aria-current="page">Datenschutzerklärung</li>
+      </ol>
+    </nav>
+
+    <article class="prose-card">
+      <h1 id="main-content" tabindex="-1">Datenschutzerklärung: Bodensee-Pegel</h1>
+      <p class="lead-text">
+        Stand: Dezember 2026 · Gilt für die Android-App <strong>Bodensee-Pegel</strong> (Package-Name: <code>com.bodensee.widget</code>, Version 1.5.0).
+      </p>
+
+      <section class="prose-section">
+        <h2>1. Verantwortlicher</h2>
+        <p>
+          <strong>Steffen Matthias</strong><br>
+          Ruppanerstraße 15, 78464 Konstanz, Deutschland<br>
+          E-Mail: <a href="mailto:SteffenMatthias89@gmail.com">SteffenMatthias89@gmail.com</a>
+        </p>
+      </section>
+
+      <section class="prose-section">
+        <h2>2. Kurzfassung für Google Play Datensicherheit</h2>
+        <p>
+          Bodensee-Pegel ist eine datensparsame Informations- und Widget-App ohne Benutzerkonto, ohne eigene SeaScript-Server und ohne Analyse- oder Werbe-SDKs.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption>Übersicht der Datenverarbeitung in Bodensee-Pegel</caption>
+            <thead>
+              <tr>
+                <th scope="col">Datenkategorie</th>
+                <th scope="col">Verarbeitung &amp; Speicherort</th>
+                <th scope="col">Weitergabe an Dritte / SeaScript-Server</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>App-Einstellungen &amp; Messwert-Cache (gewählte Station, Sprache, Theme, Pegel-Grenzwert, zuletzt abgerufene Werte)</td>
+                <td>Ausschließlich lokal auf dem Gerät (<code>SharedPreferences</code> / App-Speicher), <code>allowBackup="false"</code></td>
+                <td>Keine Weitergabe; kein SeaScript-Server</td>
+              </tr>
+              <tr>
+                <td>Standortdaten (GPS / Netzwerkstandort)</td>
+                <td><strong>Werden nicht erhoben</strong> (keine Standortberechtigung)</td>
+                <td>Keine</td>
+              </tr>
+              <tr>
+                <td>Technisch bedingte Verbindungsdaten (IP-Adresse) beim Abruf amtlicher Open-Data-APIs</td>
+                <td>Direkte TLS-Verbindung (HTTPS) vom Endgerät zu den jeweiligen Open-Data-Servern</td>
+                <td>Nur an den jeweiligen Datenanbieter (siehe Abschnitt 4), keine Weitergabe zu Werbe- oder Trackingzwecken</td>
+              </tr>
+              <tr>
+                <td>Personenbezogene Profile, Werbung, Analytics</td>
+                <td>Nicht vorhanden</td>
+                <td>Keine</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="prose-section">
+        <h2>3. Berechtigungen &amp; technische Schutzmaßnahmen</h2>
+        <p>Laut <code>AndroidManifest.xml</code> deklariert die App ausschließlich folgende Berechtigungen:</p>
+        <ul>
+          <li><code>android.permission.INTERNET</code> und <code>android.permission.ACCESS_NETWORK_STATE</code>: Erforderlich, um aktuelle Pegel-, Abfluss-, Wassertemperatur-, Wetter- und Sturmwarnungsdaten abzurufen sowie vor dem Abruf den Netzwerkstatus zu prüfen.</li>
+          <li><code>android.permission.POST_NOTIFICATIONS</code> (optional ab Android 13): Ausschließlich für die lokal auf dem Gerät erzeugte stumme Live-Pegel-Benachrichtigung sowie die konfigurierbare Niedrigwasser-/Pegelwarnung.</li>
+        </ul>
+        <p>
+          <strong>Technische Härtung:</strong> Über <code>network_security_config.xml</code> ist unverschlüsselter HTTP-Datenverkehr systemweit untersagt (<code>cleartextTrafficPermitted="false"</code>). Es werden maximal 512 KB pro API-Antwort gelesen und lokale App-Daten sind durch <code>android:allowBackup="false"</code> vom Android-Cloud-Backup ausgeschlossen.
+        </p>
+      </section>
+
+      <section class="prose-section">
+        <h2>4. Abruf externer Open-Data-Schnittstellen</h2>
+        <p>
+          Wenn Sie die App öffnen, das Homescreen-Widget aktualisieren oder die periodische Hintergrundsynchronisation über den Android <strong>WorkManager</strong> aktiv ist, baut Ihr Endgerät direkte HTTPS-Verbindungen zu folgenden öffentlichen Open-Data-Schnittstellen auf (Rechtsgrundlage: Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO – Bereitstellung der angeforderten Messwerte):
+        </p>
+        <ul>
+          <li><strong>WSV PEGELONLINE</strong> (<code>www.pegelonline.wsv.de</code>) – Wasserstände Konstanz &amp; Konstanz-Rhein</li>
+          <li><strong>BAFU Schweiz</strong> (<code>data.bafu.admin.ch</code>) – Schweizer Pegel- und Zuflussdaten</li>
+          <li><strong>Land Vorarlberg VOWIS</strong> (<code>vowis.vorarlberg.at</code>) – Pegel Bregenz, historische Statistik &amp; Zuflüsse</li>
+          <li><strong>Kanton Thurgau</strong> (<code>data.tg.ch</code>) – Seerhein Gottlieben</li>
+          <li><strong>Eawag Alplakes API</strong> (<code>alplakes-api.eawag.ch</code>) – Wassertemperatur (1 m Tiefe, Obersee &amp; Untersee)</li>
+          <li><strong>BrightSky / Deutscher Wetterdienst (DWD)</strong> (<code>api.brightsky.dev</code>) – Wetter &amp; Sturmwarnungen anhand fester Stations- bzw. Bodensee-Koordinaten</li>
+        </ul>
+        <p>
+          Bei diesen HTTPS-Abrufen erhalten die Server der jeweiligen Datenanbieter technisch bedingt Ihre IP-Adresse sowie ggf. den verwendeten HTTP-Client-Header (OkHttp). SeaScript betreibt keinen eigenen Proxy- oder Zwischenserver und erhält zu keinem Zeitpunkt Einblick in diese Zugriffe.
+        </p>
+      </section>
+
+      <section class="prose-section">
+        <h2>5. Keine Werbung, kein Tracking, keine eigenen Server</h2>
+        <p>
+          Bodensee-Pegel enthält keine Werbebanner, keine Analyse-SDKs, keine Crash-Reporting-Dienste von Drittanbietern und keine Social-Media-Tracker. Es findet keine Weitergabe von Daten zu Werbe- oder Profilbildungszwecken statt.
+        </p>
+      </section>
+
+      <section class="prose-section">
+        <h2>6. Speicherdauer, Löschung &amp; Widerruf</h2>
+        <ul>
+          <li><strong>Lokale App-Daten löschen:</strong> Sie können gespeicherte Einstellungen und zwischengespeicherte Messwerte jederzeit über die Android-Systemeinstellungen (<em>Apps → Bodensee-Pegel → Speicher &amp; Cache → Speicherinhalt löschen</em>) oder durch Deinstallation der App vollständig entfernen.</li>
+          <li><strong>Benachrichtigungen &amp; Hintergrundsync:</strong> Benachrichtigungen und Hintergrundaktualisierungen lassen sich jederzeit in den App-Einstellungen bzw. in den Android-App-Berechtigungen deaktivieren.</li>
+        </ul>
+      </section>
+
+      <section class="prose-section">
+        <h2>7. Ihre Betroffenenrechte</h2>
+        <p>
+          Ihnen stehen nach der DSGVO die Rechte auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch (Art. 21) zu. Da SeaScript selbst keine personenbezogenen Daten auf eigenen Servern speichert, liegen bei mir keine Nutzungsdaten vor. Bei Fragen wenden Sie sich bitte an <a href="mailto:SteffenMatthias89@gmail.com">SteffenMatthias89@gmail.com</a>.
+        </p>
+        <p>
+          Zudem haben Sie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO), z. B. beim <strong>Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg (LfDI BW)</strong>, Lautenschlagerstraße 20, 70173 Stuttgart (<a href="https://www.baden-wuerttemberg.datenschutz.de" rel="noopener noreferrer">www.baden-wuerttemberg.datenschutz.de</a>).
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 SeaScript · Bodensee-Pegel · Steffen Matthias, Konstanz</p>
+      <nav aria-label="Fußzeile">
+        <ul class="footer-nav">
+          <li><a href="../index.html">Startseite</a></li>
+          <li><a href="index.html">App-Übersicht</a></li>
+          <li><a href="../impressum.html">Impressum</a></li>
+          <li><a href="../privacy.html">Website-Datenschutz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
