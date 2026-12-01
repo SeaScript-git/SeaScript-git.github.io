@@ -1,9 +1,0 @@
-<svg viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BodenseeFähre App-Icon">
-  <rect width="108" height="108" rx="24" fill="#0288D1"/>
-  <path d="M0,66 Q27,61 54,66 T108,66 L108,84 A24,24 0 0 1 84,108 L24,108 A24,24 0 0 1 0,84 Z" fill="#016CA8"/>
-  <path d="M47,30 L61,30 C62.6,30 64,31.4 64,33 L64,38 L44,38 L44,33 C44,31.4 45.4,30 47,30 Z" fill="#FFFFFF"/>
-  <path d="M35,38 L73,38 C74.8,38 76,39.3 76,41 L76,47 L32,47 L32,41 C32,39.3 33.2,38 35,38 Z" fill="#E0F2FE"/>
-  <path d="M24,47 L84,47 C84.9,47 85.4,48.1 84.9,48.9 L78.8,59.2 C77.6,61.1 75.5,62 73.2,62 L34.8,62 C32.5,62 30.4,61.1 29.2,59.2 L23.1,48.9 C22.6,48.1 23.1,47 24,47 Z" fill="#FFFFFF"/>
-  <path d="M26,68.5 Q35.5,64.5 45,68.5 T64,68.5 T82,68.5" fill="none" stroke="#BAE6FD" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="M33,76 Q43.5,72.5 54,76 T75,76" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
-</svg>
