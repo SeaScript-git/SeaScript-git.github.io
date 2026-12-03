@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <!-- Opaque sunlit aqua-cream background -->
+  <rect x="0" y="0" width="108" height="108" fill="#E6F7FA" />
+  <circle cx="54" cy="54" r="40" fill="#CCFBF1" fill-opacity="0.60" />
+
+  <!-- Mini wooden gauge pole (Pegellatte) on left -->
+  <path d="M28,36 L33.5,36 L33.5,73 L28,73 Z"
+        fill="#FEF3C7" stroke="#1E293B" stroke-width="1.7"
+        stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M29,42 L32.2,42 M29,47 L31.5,47 M29,52 L32.2,52 M29,57 L31.5,57"
+        fill="none" stroke="#EA580C" stroke-width="1.3" stroke-linecap="round" />
+
+  <!-- Torso & Arms -->
+  <path d="M43,53 L65,53 L67,67 L41,67 Z"
+        fill="#FDE6D0" stroke="#1E293B" stroke-width="1.9"
+        stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M42.5,54 Q36,50 38,44"
+        fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M42.5,54 Q36,50 38,44"
+        fill="none" stroke="#FDE6D0" stroke-width="1.9" stroke-linecap="round" />
+  <path d="M65.5,54 Q72,50 70,44"
+        fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M65.5,54 Q72,50 70,44"
+        fill="none" stroke="#FDE6D0" stroke-width="1.9" stroke-linecap="round" />
+
+  <!-- Coral-orange striped swimming trunks (Badehose) -->
+  <path d="M41.5,60 L66.5,60 L68,72 L40,72 Z"
+        fill="#F97316" stroke="#1E293B" stroke-width="1.8"
+        stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M41.5,63.5 L66.5,63.5"
+        fill="none" stroke="#FFF7ED" stroke-width="2.0" stroke-linecap="round" />
+
+  <!-- Head -->
+  <ellipse cx="54" cy="42" rx="13" ry="12.5"
+           fill="#FDE6D0" stroke="#1E293B" stroke-width="2.0" />
+
+  <!-- Hair tuft -->
+  <path d="M43,34 Q47,25 55,27 Q62,25 65,34 Q59,31 54,32 Q48,31 43,34 Z"
+        fill="#7C2D12" stroke="#1E293B" stroke-width="1.7"
+        stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Rosy cheeks -->
+  <circle cx="45.6" cy="45.5" r="2.4" fill="#FDA4AF" fill-opacity="0.70" />
+  <circle cx="62.4" cy="45.5" r="2.4" fill="#FDA4AF" fill-opacity="0.70" />
+
+  <!-- Smiling eyes & friendly grin -->
+  <path d="M45.5,41.5 Q48,38.5 50.5,41.5"
+        fill="none" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round" />
+  <path d="M57.5,41.5 Q60,38.5 62.5,41.5"
+        fill="none" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round" />
+  <path d="M49.5,47.5 Q54,51.2 58.5,47.5"
+        fill="none" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round" />
+
+  <!-- Lake Constance waves -->
+  <path d="M24,65.5 Q34,62 44,65.5 Q54,69 64,65.5 Q74,62 84,65.5 L84,76 Q54,84 24,76 Z"
+        fill="#0EA5E9" fill-opacity="0.78" />
+  <path d="M24,65.5 Q34,62 44,65.5 Q54,69 64,65.5 Q74,62 84,65.5"
+        fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" />
+  <path d="M28,72 Q39,69 50,72 Q62,75 78,71.5"
+        fill="none" stroke="#BAE6FD" stroke-width="1.4" stroke-linecap="round" />
+</svg>

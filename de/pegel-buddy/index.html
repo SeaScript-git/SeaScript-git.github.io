@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Pegel Buddy – Bodensee Wasserstand, Wassertemperatur &amp; Widgets | SeaScript</title>
+  <meta name="description" content="Pegel Buddy (com.pegelbuddy.app): Bodensee-Wasserstände, Wassertemperaturen, Brücken-Durchfahrtshöhen, Zu- & Abflüsse, Sturmwarnungen und 1×1- / Standard-Widgets auf Basis amtlicher Open Data.">
+  <link rel="alternate" hreflang="en" href="../../pegel-buddy/index.html">
+  <link rel="alternate" hreflang="de" href="index.html">
+  <link rel="alternate" hreflang="x-default" href="../../pegel-buddy/index.html">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/seascript-favicon.svg">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link">
+        <img src="../../assets/icons/seascript-favicon.svg" alt="" class="brand-logo" width="42" height="42">
+        <span>
+          <span class="brand-title">SeaScript</span>
+          <span class="brand-tag">Privates Hobbyprojekt · Konstanz</span>
+        </span>
+      </a>
+      <div class="header-controls">
+        <nav aria-label="Hauptmenü">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">Startseite</a></li>
+            <li><a href="index.html" class="nav-link" aria-current="page">Pegel Buddy</a></li>
+            <li><a href="privacy.html" class="nav-link">App-Datenschutz</a></li>
+            <li><a href="../impressum.html" class="nav-link">Impressum</a></li>
+            <li><a href="../privacy.html" class="nav-link">Website-Datenschutz</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Sprache">
+          <a href="../../pegel-buddy/index.html" class="lang-option" lang="en" hreflang="en">EN</a>
+          <a href="index.html" class="lang-option" lang="de" hreflang="de" aria-current="page">DE</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Brotkrumen">
+      <ol>
+        <li><a href="../index.html">Startseite</a></li>
+        <li aria-current="page">Pegel Buddy</li>
+      </ol>
+    </nav>
+
+    <section class="hero-card" aria-labelledby="main-content">
+      <div class="hero-grid">
+        <div>
+          <div class="app-card-head">
+            <img src="../../assets/icons/pegel-buddy.svg" alt="Pegel Buddy App-Icon" class="app-icon app-icon--lg" width="72" height="72">
+            <div>
+              <span class="badge badge--amber">Bald verfügbar · Version 2.0.0 (Build 11)</span>
+              <h1 id="main-content" tabindex="-1">Pegel Buddy</h1>
+              <p class="app-meta">Package: <code>com.pegelbuddy.app</code> · Kostenlos, werbefrei &amp; 100 % Open Data</p>
+            </div>
+          </div>
+          <p class="lead-text">
+            <strong>Pegel Buddy</strong> zeigt aktuelle Wasserstände, Wassertemperaturen, Brücken-Durchfahrtshöhen, Zu- &amp; Abflüsse sowie amtliche Sturmwarnungen rund um den Bodensee – direkt in der App und auf deinen Homescreen-Widgets.
+          </p>
+          <ul class="badge-row" role="list">
+            <li class="badge badge--teal">100 % amtliche Open Data</li>
+            <li class="badge badge--brand">Jetpack Glance Widgets</li>
+            <li class="badge">Kein Konto / Kein Tracking</li>
+          </ul>
+          <div class="notice-box">
+            <strong>Privates Hobbyprojekt:</strong> Entwickelt mit <strong>Antigravity</strong> und <strong>Google Gemini</strong> für Wassersportler und Bodensee-Fans – komplett kostenfrei, werbefrei und aktuell in Vorbereitung für den Google Play Store.
+          </div>
+          <div class="actions-row">
+            <a href="privacy.html" class="btn btn--primary">Datenschutzerklärung Pegel Buddy</a>
+            <a href="../index.html#unterstuetzung" class="btn btn--secondary">Spendier mir ein Bier</a>
+          </div>
+        </div>
+
+        <figure class="feature-graphic-frame">
+          <img src="../../pegel-buddy/assets/feature-graphic.png"
+               alt="Pegel Buddy Funktionsgrafik mit dem dynamischen Pegel-Buddy-Charakter im Bodensee neben einer Pegellatte"
+               fetchpriority="high"
+               width="1024"
+               height="500">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="features-heading">
+      <h2 id="features-heading">Funktionen im Überblick (v2.0.0)</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Dynamischer Pegel Buddy</h3>
+          <p>
+            Ein verspieltes, dynamisches Avatar-Icon zeigt auf einen Blick sowohl den Wasserstand (von trockenem Sandboden bis Hochwasser mit Luftblasen) als auch 5 passende Wassertemperatur-Outfits – vom langen Neoprenanzug beim Eisbaden bis zum Schwimmring mit Cocktail.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Pegel-Einordnung &amp; Tiefgang-Warnung</h3>
+          <p>
+            Vergleicht den aktuellen Pegel mit Vortag, Vorjahr, langjährigem Mittel sowie dem historischen Tagesbereich (1864–2024) direkt in der Grafik. Eine konfigurierbare Niedrigwasser-Warnung benachrichtigt bei Erreichen deines cm-Grenzwerts einmalig per Push und markiert den Pegel rot.
+          </p>
+        </article>
+        <article class="card">
+          <h3>5-stufige Wassertemperatur</h3>
+          <p>
+            Amtliche Wassertemperaturen in 1 m Tiefe für Konstanz / Obersee und Untersee (Eawag Alplakes), Bregenz (VOWIS) und Seerhein Gottlieben (Kanton Thurgau) mit klarer Einschätzung von <em>Perfekt zum Eisbaden</em> bis <em>Badewanne</em>.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Durchfahrtshöhen &amp; Wasserbilanz</h3>
+          <p>
+            Berechnet freie Brücken-Durchfahrtshöhen ab dem Pegel Konstanz (Rheinbrücke Konstanz links/mittig/rechts, Fahrradbrücke Konstanz, Schänzlebrücke, Lindau Kleiner See) und zeigt Zu- &amp; Abflüsse (Alpenrhein, Bregenzerach, Dornbirnerach, Leiblach, Goldach, Salmsacher Aach, Neuhausen).
+          </p>
+        </article>
+        <article class="card">
+          <h3>Sturmwarnung &amp; Wetter</h3>
+          <p>
+            Regionale DWD-Wind- und Sturmwarnstufen getrennt für West-, Mittel- und Ostsee sowie Lufttemperatur, gefühlte Temperatur und Wind über BrightSky – anhand fester Seekoordinaten, ohne GPS-Abfrage deines Standorts.
+          </p>
+        </article>
+        <article class="card">
+          <h3>1×1 &amp; Responsive Widgets</h3>
+          <p>
+            1×1 Kompakt-Widget sowie responsives Standard-Widget (2×1, 2×2, 4×2+) auf Basis von Jetpack Glance – optional 100 % transparent, mit automatischer Tag-/Nacht-/Energiespar-Anpassung, einmaliger Stationsauswahl beim Start und optionaler stummer Sperrbildschirm-Anzeige.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="tech-heading">
+      <h2 id="tech-heading">Technische Eckdaten</h2>
+      <div class="prose-card">
+        <ul>
+          <li><strong>App-Name &amp; ID:</strong> Pegel Buddy (<code>com.pegelbuddy.app</code>), Version 2.0.0 (Build 11)</li>
+          <li><strong>Plattform &amp; Stack:</strong> Android 8.0+ (<code>minSdk 26</code>, <code>targetSdk 37</code>), Kotlin, Jetpack Compose, Material 3, Jetpack Glance, WorkManager, OkHttp, Jetpack DataStore</li>
+          <li><strong>Deklarierte Berechtigungen:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, optional <code>POST_NOTIFICATIONS</code> (für Niedrigwasser-Warnungen &amp; stumme Live-Anzeige). Keine Standortberechtigung (kein GPS).</li>
+          <li><strong>Sicherheits- &amp; Backup-Härtung:</strong> Striktes HTTPS via <code>network_security_config.xml</code> (<code>cleartextTrafficPermitted="false"</code>); Cloud-Backup &amp; Geräte-Transfer über <code>android:allowBackup="false"</code>, <code>data_extraction_rules.xml</code> und <code>backup_rules.xml</code> deaktiviert.</li>
+          <li><strong>Sprachen:</strong> Deutsch &amp; Englisch (inkl. einmaliger Stationsauswahl direkt beim ersten App-Start).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Offizielle Open-Data-Quellen &amp; Lizenzen</h2>
+      <div class="prose-card">
+        <div class="table-wrap">
+          <table>
+            <caption>Direkt per HTTPS angebundene öffentliche Open-Data-Schnittstellen</caption>
+            <thead>
+              <tr>
+                <th scope="col">Datenanbieter</th>
+                <th scope="col">Abgerufene Messwerte</th>
+                <th scope="col">Lizenz</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>WSV PEGELONLINE</strong> (<a href="https://www.pegelonline.wsv.de" rel="noopener noreferrer">pegelonline.wsv.de</a>)</td>
+                <td>Pegel Konstanz &amp; Konstanz-Rhein inkl. berechneter Durchfahrtshöhen</td>
+                <td><a href="https://www.govdata.de/dl-de/zero-2-0" rel="noopener noreferrer">Datenlizenz Deutschland – Zero 2.0 (dl-de/zero-2.0)</a></td>
+              </tr>
+              <tr>
+                <td><strong>Bundesamt für Umwelt (BAFU)</strong> (<a href="https://www.hydrodaten.admin.ch" rel="noopener noreferrer">hydrodaten.admin.ch</a> / <code>data.bafu.admin.ch</code>)</td>
+                <td>Romanshorn, Berlingen, Neuhausen, Alpenrhein (Diepoldsau), Goldach &amp; Salmsacher Aach</td>
+                <td>Open Government Data Schweiz (OGD)</td>
+              </tr>
+              <tr>
+                <td><strong>Amt der Vorarlberger Landesregierung, Abt. Wasserwirtschaft (VOWIS)</strong> (<a href="https://vowis.vorarlberg.at" rel="noopener noreferrer">vowis.vorarlberg.at</a>)</td>
+                <td>Pegel &amp; Wassertemperatur Bregenz, historische Tagesstatistik (1864–2024) sowie Bregenzerach, Dornbirnerach &amp; Leiblach</td>
+                <td><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a></td>
+              </tr>
+              <tr>
+                <td><strong>Eawag – Alplakes API</strong> (<a href="https://www.alplakes.eawag.ch" rel="noopener noreferrer">alplakes.eawag.ch</a> / <code>alplakes-api.eawag.ch</code>)</td>
+                <td>Wassertemperatur Konstanz / Obersee &amp; Untersee (1 m Tiefe, 1D-Simstrat-Modell)</td>
+                <td><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a></td>
+              </tr>
+              <tr>
+                <td><strong>Kanton Thurgau, Amt für Umwelt</strong> (<a href="https://data.tg.ch" rel="noopener noreferrer">data.tg.ch</a>)</td>
+                <td>Wassertemperatur Seerhein / Gottlieben</td>
+                <td><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener noreferrer">CC0 1.0 Public Domain</a></td>
+              </tr>
+              <tr>
+                <td><strong>Deutscher Wetterdienst (DWD) über BrightSky</strong> (<a href="https://brightsky.dev" rel="noopener noreferrer">brightsky.dev</a> / <code>api.brightsky.dev</code>)</td>
+                <td>Wetter &amp; regionale Wind-/Sturmwarnungen (West / Mitte / Ost)</td>
+                <td>DWD Open Data (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a> / GeoNutzV) &amp; BrightSky (<a href="https://opensource.org/license/mit" rel="noopener noreferrer">MIT-Lizenz</a>)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>Bearbeitungshinweis (CC BY 4.0):</strong> Die bezogenen Messwerte werden in der App zur Darstellung gerundet, zeitlich/regional zusammengefasst oder in Brücken-Durchfahrtshöhen umgerechnet.
+        </p>
+        <div class="notice-box notice-box--amber">
+          <p>
+            <strong>Unabhängigkeits- &amp; Haftungshinweis:</strong> Pegel Buddy ist ein unabhängiges, inoffizielles Open-Data-Projekt und steht in keiner Verbindung zu oder Beauftragung durch eine staatliche Behörde. Alle angezeigten Messwerte, Brücken-Durchfahrtshöhen, Pegelwarnungen und Sturmwarnhinweise erfolgen ohne Gewähr für Aktualität, Vollständigkeit, Verfügbarkeit oder Richtigkeit. Sie ersetzen ausdrücklich keine amtlichen Pegelanzeigen, Schifffahrtsvorschriften oder die örtlichen Sturmwarnleuchten am Bodensee.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="support-contact-heading">
+      <h2 id="support-contact-heading">Support &amp; Datenschutz</h2>
+      <div class="card">
+        <p>
+          Bei Fragen, Feedback oder Fehlermeldungen zu Pegel Buddy erreichst du mich jederzeit direkt per E-Mail unter <a href="mailto:SteffenMatthias89@gmail.com">SteffenMatthias89@gmail.com</a>.
+        </p>
+        <div class="actions-row">
+          <a href="privacy.html" class="btn btn--primary">Zur Datenschutzerklärung</a>
+          <a href="../index.html#apps" class="btn btn--secondary">Zurück zur Übersicht</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 SeaScript · Pegel Buddy · Steffen Matthias, Konstanz</p>
+      <nav aria-label="Fußzeile">
+        <ul class="footer-nav">
+          <li><a href="../index.html">Startseite</a></li>
+          <li><a href="privacy.html">App-Datenschutz</a></li>
+          <li><a href="../impressum.html">Impressum</a></li>
+          <li><a href="../privacy.html">Website-Datenschutz</a></li>
+          <li><a href="../../pegel-buddy/index.html" lang="en" hreflang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

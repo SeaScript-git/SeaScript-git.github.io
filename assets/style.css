@@ -830,6 +830,20 @@
     background-color: #FFFFFF;
   }
 
+  .feature-graphic-frame {
+    margin: 0;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    box-shadow: var(--shadow-md);
+  }
+
+  .feature-graphic-frame img {
+    inline-size: 100%;
+    block-size: auto;
+  }
+
   .shot-card {
     margin: 0;
     padding: 1.1rem;
@@ -977,7 +991,7 @@
   }
 
   @supports (corner-shape: squircle) {
-    .card, .hero-card, .prose-card, .support-card, .app-icon, .brand-logo {
+    .card, .hero-card, .prose-card, .support-card, .app-icon, .brand-logo, .feature-graphic-frame {
       corner-shape: squircle;
     }
   }
@@ -998,7 +1012,7 @@
 }
 
 @media (forced-colors: active) {
-  .card, .hero-card, .prose-card, .support-card, .notice-box, .badge, .btn, .qr-box, .mockup-placeholder, .lang-switch {
+  .card, .hero-card, .prose-card, .support-card, .notice-box, .badge, .btn, .qr-box, .mockup-placeholder, .lang-switch, .feature-graphic-frame {
     border: 1px solid CanvasText;
     box-shadow: none;
   }
