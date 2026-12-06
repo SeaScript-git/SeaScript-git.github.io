@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>PKV Monkey – Medical Bills, Deductible &amp; No-Claims Bonus | SeaScript</title>
+  <meta name="description" content="PKV Monkey (com.seascript.pkvmonkey): Private health insurance (PKV) invoice &amp; no-claims bonus (BRE) calculator with 3-zone orientation, on-device OCR, searchable A4 PDFs, and optional Google Drive sync.">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="de" href="../de/pkv-monkey/index.html">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/seascript-favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link">
+        <img src="../assets/icons/seascript-favicon.svg" alt="" class="brand-logo" width="42" height="42">
+        <span>
+          <span class="brand-title">SeaScript</span>
+          <span class="brand-tag">Private Hobby Project · Konstanz</span>
+        </span>
+      </a>
+      <div class="header-controls">
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link">Home</a></li>
+            <li><a href="index.html" class="nav-link" aria-current="page">PKV Monkey</a></li>
+            <li><a href="privacy.html" class="nav-link">App Privacy</a></li>
+            <li><a href="../impressum.html" class="nav-link">Legal Notice</a></li>
+            <li><a href="../privacy.html" class="nav-link">Website Privacy</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="index.html" class="lang-option" lang="en" hreflang="en" aria-current="page">EN</a>
+          <a href="../de/pkv-monkey/index.html" class="lang-option" lang="de" hreflang="de">DE</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li aria-current="page">PKV Monkey</li>
+      </ol>
+    </nav>
+
+    <section class="hero-card" aria-labelledby="main-content">
+      <div class="hero-grid">
+        <div>
+          <div class="app-card-head">
+            <img src="../assets/icons/pkv-monkey.svg" alt="PKV Monkey App Icon" class="app-icon app-icon--lg" width="72" height="72">
+            <div>
+              <span class="badge badge--amber">Coming Soon · Version 1.17.0 (Build 18)</span>
+              <h1 id="main-content" tabindex="-1">PKV Monkey</h1>
+              <p class="app-meta">Package: <code>com.seascript.pkvmonkey</code> · Free, Ad-Free &amp; 100% Local-First</p>
+            </div>
+          </div>
+          <p class="lead-text">
+            <strong>PKV Monkey</strong> – no monkey business with medical bills, deductibles, and no-claims bonuses. Calculates per person and calendar year when submitting German private health insurance (PKV) invoices makes sense mathematically, and when self-paying to keep a potential premium refund (<em>Beitragsrückerstattung / BRE</em>) pays off more.
+          </p>
+          <ul class="badge-row" role="list">
+            <li class="badge badge--teal">100% Local on Device</li>
+            <li class="badge badge--brand">On-Device OCR &amp; Searchable PDFs</li>
+            <li class="badge">Google Drive Optional</li>
+          </ul>
+          <div class="notice-box">
+            <strong>Private Hobby Project:</strong> Built without developer servers, ads, or in-app purchases for adult policyholders and families – currently being prepared for release on Google Play.
+          </div>
+          <div class="actions-row">
+            <a href="privacy.html" class="btn btn--primary">PKV Monkey Privacy Policy</a>
+            <a href="privacy.html#data-deletion" class="btn btn--secondary">Data Deletion Guide</a>
+          </div>
+        </div>
+
+        <figure class="feature-graphic-frame">
+          <img src="assets/feature-graphic.png"
+               alt="PKV Monkey feature graphic showing the monkey mascot and dashboard preview with German headline"
+               fetchpriority="high"
+               width="1024"
+               height="500">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="shots-heading">
+      <h2 id="shots-heading">App Screenshots</h2>
+      <p class="section-lead">Views from PKV Monkey v1.17.0 using anonymized sample data (German-language UI tailored to German PKV tariffs).</p>
+      <div class="grid-3">
+        <figure class="shot-card">
+          <div class="phone-frame">
+            <img src="screenshots/01-dashboard.png"
+                 alt="PKV Monkey dashboard showing the 3-zone recommendation card, deductible and break-even bar, preventive vouchers, and reimbursement metrics"
+                 loading="lazy"
+                 width="493"
+                 height="1100">
+          </div>
+          <figcaption>
+            <strong>3-Zone Dashboard</strong>
+            Displays deductible status, potential BRE + bonus vouchers, exact break-even threshold, and current savings advantage.
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="phone-frame">
+            <img src="screenshots/02-editor.png"
+                 alt="PKV Monkey invoice editor showing invoice date, service date, clinic name, euro amount, adult or child assignment, status toggles, and PDF attachment"
+                 loading="lazy"
+                 width="493"
+                 height="1100">
+          </div>
+          <figcaption>
+            <strong>Invoice Editor &amp; Receipt PDF</strong>
+            Track invoice and service dates, paid/submitted/settled statuses, and attach multi-page camera scans as searchable A4 PDFs.
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="phone-frame">
+            <img src="screenshots/03-settings.png"
+                 alt="PKV Monkey settings showing optional Google Drive sync into PKV-Monkey folder, adult and child profiles, and optional email submission toggle"
+                 loading="lazy"
+                 width="493"
+                 height="1100">
+          </div>
+          <figcaption>
+            <strong>Profiles &amp; Opt-In Drive Sync</strong>
+            Configure adults, children, annual tariff rules, optional Google Drive backup, and prefilled email handoff per person.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="features-heading">
+      <h2 id="features-heading">Key Features (v1.17.0)</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>3-Zone Orientation Logic</h3>
+          <p>
+            Distinguishes Zone 1 (still below deductible), Zone 2 (deductible reached, yet BRE still higher than expected reimbursement), and Zone 3 (submission pays off mathematically above break-even).
+          </p>
+        </article>
+        <article class="card">
+          <h3>Flexible 3-Way Preventive Rules</h3>
+          <p>
+            Choose per person and year: standard counting, bonus vouchers (preventive checkups, dental, or custom categories like glasses or osteopathy with receipt scan), or preventive bills marked exempt from deductible &amp; BRE.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Scanner, OCR &amp; Searchable PDFs</h3>
+          <p>
+            Scan multi-page receipts via Google ML Kit Document Scanner (auto-crop, deskew, shadow removal) or import files. Local OCR extracts dates, practitioner, and amount and builds compact searchable A4 PDFs.
+          </p>
+        </article>
+        <article class="card">
+          <h3>3-Way Settlement &amp; Year Rollover</h3>
+          <p>
+            Separately record reimbursed amounts, deductible portions, and out-of-pocket costs per invoice, switch evaluation between service date or invoice date, and carry tariff rules into the next year in one tap.
+          </p>
+        </article>
+        <article class="card">
+          <h3>ZIP Packages &amp; Email Handoff</h3>
+          <p>
+            Export annual receipt archives (PDFs &amp; CSV) as a ZIP via Android's share sheet, or optionally prepare single/batch prefilled email drafts with attachments for your installed email app.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Opt-In Google Drive &amp; Full Delete</h3>
+          <p>
+            100% offline without sign-in. Optional backup uses only the narrow <code>drive.file</code> scope inside your own <code>PKV-Monkey/</code> folder, with single-person restore and complete local + cloud deletion.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="tech-heading">
+      <h2 id="tech-heading">Technical &amp; Google Play Store Information</h2>
+      <div class="prose-card">
+        <ul>
+          <li><strong>App Name &amp; ID:</strong> PKV Monkey (<code>com.seascript.pkvmonkey</code>), Version 1.17.0 (Build 18)</li>
+          <li><strong>Store Category &amp; Pricing:</strong> Finance (private cost, receipt &amp; reimbursement calculator) · 100% free, no ads, no in-app purchases</li>
+          <li><strong>Target Audience:</strong> Adults (18+) – designed for managing private health insurance contracts and medical receipts</li>
+          <li><strong>Platform &amp; Stack:</strong> Android 8.0+ (<code>minSdk 26</code>, <code>targetSdk 37</code>), Kotlin, Jetpack Compose, Material 3 (incl. Android 13+ themed monochrome icon support), Room SQLite, Retrofit/OkHttp (query logging disabled), Kotlinx Serialization, Google ML Kit (On-Device Text Recognition &amp; Document Scanner), Android Credential Manager / Google Play Services Auth</li>
+          <li><strong>Declared Permissions:</strong> Only <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> (for optional Google Sign-In and Google Drive REST API v3 sync) plus a narrow <code>&lt;queries&gt;</code> entry strictly to detect local email apps when email draft handoff is enabled. No location, camera, contacts, phone, microphone, or public storage permissions.</li>
+          <li><strong>Storage &amp; Backup Hardening:</strong> Structured records in Room SQLite; PDFs stored exclusively in private app storage (<code>filesDir/belege</code>); cloud backup &amp; device transfer disabled via <code>android:allowBackup="false"</code>, <code>backup_rules.xml</code>, and <code>data_extraction_rules.xml</code>.</li>
+        </ul>
+        <div class="notice-box notice-box--amber">
+          <p>
+            <strong>Health Apps &amp; Legal Disclaimer:</strong> PKV Monkey is strictly a private calculation, receipt, and reimbursement tracking aid (administration only – not a medical device, no diagnoses, and no treatment recommendations). It provides no insurance, legal, or tax advice and has no affiliation with any insurer. Only your insurer's policy terms and official benefit statements are legally binding.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="support-contact-heading">
+      <h2 id="support-contact-heading">Support, Privacy &amp; Data Deletion</h2>
+      <div class="card">
+        <p>
+          For questions, feedback, or support regarding PKV Monkey, contact <a href="mailto:SteffenMatthias89@gmail.com">SteffenMatthias89@gmail.com</a>. Full details on GDPR Art. 9 data handling, Google Play Data Safety, and permanent data deletion can be found in the Privacy Policy.
+        </p>
+        <div class="actions-row">
+          <a href="privacy.html" class="btn btn--primary">Read Privacy Policy</a>
+          <a href="privacy.html#data-deletion" class="btn btn--secondary">Data Deletion Guide</a>
+          <a href="../index.html#apps" class="btn btn--secondary">Back to Overview</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 SeaScript · PKV Monkey · Steffen Matthias, Konstanz</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="privacy.html">App Privacy</a></li>
+          <li><a href="../impressum.html">Legal Notice</a></li>
+          <li><a href="../privacy.html">Website Privacy</a></li>
+          <li><a href="../de/pkv-monkey/index.html" lang="de" hreflang="de">Deutsch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
