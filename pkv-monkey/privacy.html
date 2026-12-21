@@ -55,7 +55,7 @@
     <article class="prose-card">
       <h1 id="main-content" tabindex="-1">Privacy Policy: PKV Monkey</h1>
       <p class="lead-text">
-        Last updated: December 2026 · Applies to the Android app <strong>PKV Monkey</strong> (Package name: <code>com.seascript.pkvmonkey</code>, Version 1.17.0 / Build 18).
+        Last updated: December 2026 · Applies to the Android app <strong>PKV Monkey</strong> (Package name: <code>com.seascript.pkvmonkey</code>, Version 1.17.3 / Build 22).
       </p>
 
       <section class="prose-section">
@@ -146,9 +146,10 @@
       <section class="prose-section">
         <h2>6. Declared App Permissions (<code>AndroidManifest.xml</code>)</h2>
         <ul>
+          <li><code>android.permission.CAMERA</code> (optional runtime permission, <code>android.hardware.camera</code> <code>required="false"</code>): Requested only when you actively photograph receipts or documents using the camera fallback alongside the Google ML Kit Document Scanner. Photos are processed locally and saved strictly in private app storage (<code>filesDir/belege</code>) – never in the public gallery and never uploaded to developer servers. Importing existing photos or PDFs works completely without granting camera permission.</li>
           <li><code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code>: Used exclusively for optional Google Sign-In and Google Drive REST API v3 sync (including network checks beforehand). Without Google Drive sign-in, no network communication occurs.</li>
-          <li><strong>No sensitive device permissions:</strong> No location, camera, contacts, phone, microphone, or public storage permissions are declared. Document scanning and file imports use Android's system picker and the Google ML Kit Document Scanner.</li>
-          <li><strong>Narrow <code>&lt;queries&gt;</code> declaration:</strong> Strictly checks locally installed email apps on your device when the optional email draft handoff feature is used.</li>
+          <li><strong>No other sensitive device permissions:</strong> No location, contacts, phone, microphone, or public storage permissions are declared.</li>
+          <li><strong>Narrow <code>&lt;queries&gt;</code> declarations:</strong> Strictly checks locally available camera apps (<code>IMAGE_CAPTURE</code> fallback) and installed email apps when the optional email draft handoff feature is used.</li>
         </ul>
       </section>
 

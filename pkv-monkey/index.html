@@ -57,7 +57,7 @@
           <div class="app-card-head">
             <img src="../assets/icons/pkv-monkey.svg" alt="PKV Monkey App Icon" class="app-icon app-icon--lg" width="72" height="72">
             <div>
-              <span class="badge badge--amber">Beta Testers Wanted · Version 1.17.0 (Build 18)</span>
+              <span class="badge badge--amber">Beta Testers Wanted · Version 1.17.3 (Build 22)</span>
               <h1 id="main-content" tabindex="-1">PKV Monkey</h1>
               <p class="app-meta">Package: <code>com.seascript.pkvmonkey</code> · Free, Ad-Free &amp; 100% Local-First</p>
             </div>
@@ -117,7 +117,7 @@
 
     <section class="section-block" aria-labelledby="shots-heading">
       <h2 id="shots-heading">App Screenshots</h2>
-      <p class="section-lead">Views from PKV Monkey v1.17.0 using anonymized sample data (German-language UI tailored to German PKV tariffs).</p>
+      <p class="section-lead">Views from PKV Monkey v1.17.3 using anonymized sample data (German-language UI tailored to German PKV tariffs).</p>
       <div class="grid-3">
         <figure class="shot-card">
           <div class="phone-frame">
@@ -162,7 +162,7 @@
     </section>
 
     <section class="section-block" aria-labelledby="features-heading">
-      <h2 id="features-heading">Key Features (v1.17.0)</h2>
+      <h2 id="features-heading">Key Features (v1.17.3)</h2>
       <div class="grid-3">
         <article class="card">
           <h3>3-Zone Orientation Logic</h3>
@@ -179,7 +179,7 @@
         <article class="card">
           <h3>Scanner, OCR &amp; Searchable PDFs</h3>
           <p>
-            Scan multi-page receipts via Google ML Kit Document Scanner (auto-crop, deskew, shadow removal) or import files. Local OCR extracts dates, practitioner, and amount and builds compact searchable A4 PDFs.
+            Scan multi-page receipts via Google ML Kit Document Scanner (with camera fallback, auto-crop, deskew, shadow removal) or import files. High-resolution local PDF rendering (up to 2800 px with contrast pass) and <code>%PDF</code> header detection power accurate on-device OCR and compact searchable A4 PDFs.
           </p>
         </article>
         <article class="card">
@@ -197,7 +197,7 @@
         <article class="card">
           <h3>Opt-In Google Drive &amp; Full Delete</h3>
           <p>
-            100% offline without sign-in. Optional backup uses only the narrow <code>drive.file</code> scope inside your own <code>PKV-Monkey/</code> folder, with single-person restore and complete local + cloud deletion.
+            100% offline without sign-in. Optional backup uses only the narrow <code>drive.file</code> scope inside your own <code>PKV-Monkey/</code> folder, including multi-page restore (also recognizing legacy backup folders), email templates, and complete local + cloud deletion.
           </p>
         </article>
       </div>
@@ -207,11 +207,11 @@
       <h2 id="tech-heading">Technical &amp; Google Play Store Information</h2>
       <div class="prose-card">
         <ul>
-          <li><strong>App Name &amp; ID:</strong> PKV Monkey (<code>com.seascript.pkvmonkey</code>), Version 1.17.0 (Build 18)</li>
+          <li><strong>App Name &amp; ID:</strong> PKV Monkey (<code>com.seascript.pkvmonkey</code>), Version 1.17.3 (Build 22)</li>
           <li><strong>Store Category &amp; Pricing:</strong> Finance (private cost, receipt &amp; reimbursement calculator) · 100% free, no ads, no in-app purchases</li>
           <li><strong>Target Audience:</strong> Adults (18+) – designed for managing private health insurance contracts and medical receipts</li>
-          <li><strong>Platform &amp; Stack:</strong> Android 8.0+ (<code>minSdk 26</code>, <code>targetSdk 37</code>), Kotlin, Jetpack Compose, Material 3 (incl. Android 13+ themed monochrome icon support), Room SQLite, Retrofit/OkHttp (query logging disabled), Kotlinx Serialization, Google ML Kit (On-Device Text Recognition &amp; Document Scanner), Android Credential Manager / Google Play Services Auth</li>
-          <li><strong>Declared Permissions:</strong> Only <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> (for optional Google Sign-In and Google Drive REST API v3 sync) plus a narrow <code>&lt;queries&gt;</code> entry strictly to detect local email apps when email draft handoff is enabled. No location, camera, contacts, phone, microphone, or public storage permissions.</li>
+          <li><strong>Platform &amp; Stack:</strong> Android 8.0+ (<code>minSdk 26</code>, <code>targetSdk 37</code>), Kotlin, Jetpack Compose, Material 3 (incl. Android 13+ themed monochrome icon support), Room SQLite, Retrofit/OkHttp (query logging disabled), Kotlinx Serialization, Google ML Kit (On-Device Text Recognition &amp; Document Scanner, R8-hardened), Android Credential Manager / Google Play Services Auth</li>
+          <li><strong>Declared Permissions:</strong> Optional <code>CAMERA</code> runtime permission (<code>android.hardware.camera</code> <code>required="false"</code>, solely for local receipt photography / camera fallback; import works without it), plus <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> (strictly for optional Google Sign-In and Drive sync) and narrow <code>&lt;queries&gt;</code> entries for local camera and email apps. No location, contacts, phone, microphone, or public storage permissions.</li>
           <li><strong>Storage &amp; Backup Hardening:</strong> Structured records in Room SQLite; PDFs stored exclusively in private app storage (<code>filesDir/belege</code>); cloud backup &amp; device transfer disabled via <code>android:allowBackup="false"</code>, <code>backup_rules.xml</code>, and <code>data_extraction_rules.xml</code>.</li>
         </ul>
         <div class="notice-box notice-box--amber">

@@ -55,7 +55,7 @@
     <article class="prose-card">
       <h1 id="main-content" tabindex="-1">Datenschutzerklärung: PKV Monkey</h1>
       <p class="lead-text">
-        Stand: Dezember 2026 · Gilt für die Android-App <strong>PKV Monkey</strong> (Package-Name: <code>com.seascript.pkvmonkey</code>, Version 1.17.0 / Build 18).
+        Stand: Dezember 2026 · Gilt für die Android-App <strong>PKV Monkey</strong> (Package-Name: <code>com.seascript.pkvmonkey</code>, Version 1.17.3 / Build 22).
       </p>
 
       <section class="prose-section">
@@ -146,9 +146,10 @@
       <section class="prose-section">
         <h2>6. Deklarierte App-Berechtigungen (<code>AndroidManifest.xml</code>)</h2>
         <ul>
+          <li><code>android.permission.CAMERA</code> (optionale Laufzeitberechtigung, <code>android.hardware.camera</code> <code>required="false"</code>): Wird ausschließlich angefragt, wenn du aktiv Belege per Kamera-Fallback ergänzend zum Google ML Kit Document Scanner fotografierst. Aufnahmen werden rein lokal verarbeitet und nur im privaten App-Speicher (<code>filesDir/belege</code>) gesichert – niemals in der öffentlichen Galerie und niemals auf Entwickler-Servern. Der Import vorhandener Fotos oder PDFs funktioniert vollständig ohne Kameraberechtigung.</li>
           <li><code>android.permission.INTERNET</code> und <code>android.permission.ACCESS_NETWORK_STATE</code>: Ausschließlich für den optionalen Google-Drive-Sync (Google Drive REST API v3) und den Google-Anmeldedienst sowie die Prüfung der Netzwerkverfügbarkeit vorab. Ohne Drive-Anmeldung findet keinerlei Netzwerkkommunikation statt.</li>
-          <li><strong>Keine sensiblen Geräteberechtigungen:</strong> Es werden keine Standort-, Kontakt-, Telefon-, Mikrofon- oder dauerhaften Speicher-Berechtigungen angefordert; Kamera- und Dokumenten-Importe laufen über System-Picker bzw. den Google ML Kit Document Scanner.</li>
-          <li><strong>Eng begrenztes <code>&lt;queries&gt;</code>-Element:</strong> Prüft ausschließlich lokal auf deinem Gerät verfügbare E-Mail-Apps, falls du die optionale E-Mail-Einreichung nutzt.</li>
+          <li><strong>Keine weiteren sensiblen Geräteberechtigungen:</strong> Es werden keine Standort-, Kontakt-, Telefon-, Mikrofon- oder dauerhaften Speicher-Berechtigungen angefordert.</li>
+          <li><strong>Eng begrenzte <code>&lt;queries&gt;</code>-Elemente:</strong> Prüfen ausschließlich lokal auf deinem Gerät verfügbare Kamera-Apps (<code>IMAGE_CAPTURE</code>-Fallback) sowie installierte E-Mail-Apps, falls du die optionale E-Mail-Einreichung nutzt.</li>
         </ul>
       </section>
 

@@ -57,7 +57,7 @@
           <div class="app-card-head">
             <img src="../../assets/icons/pkv-monkey.svg" alt="PKV Monkey App-Icon" class="app-icon app-icon--lg" width="72" height="72">
             <div>
-              <span class="badge badge--amber">Beta-Tester gesucht · Version 1.17.0 (Build 18)</span>
+              <span class="badge badge--amber">Beta-Tester gesucht · Version 1.17.3 (Build 22)</span>
               <h1 id="main-content" tabindex="-1">PKV Monkey</h1>
               <p class="app-meta">Package: <code>com.seascript.pkvmonkey</code> · Kostenlos, werbefrei &amp; 100 % lokal</p>
             </div>
@@ -117,7 +117,7 @@
 
     <section class="section-block" aria-labelledby="shots-heading">
       <h2 id="shots-heading">App-Screenshots</h2>
-      <p class="section-lead">Einblicke in PKV Monkey v1.17.0 mit anonymisierten Beispieldaten für Tarife mit Selbstbeteiligung, BRE und Vorsorge-Gutscheinen.</p>
+      <p class="section-lead">Einblicke in PKV Monkey v1.17.3 mit anonymisierten Beispieldaten für Tarife mit Selbstbeteiligung, BRE und Vorsorge-Gutscheinen.</p>
       <div class="grid-3">
         <figure class="shot-card">
           <div class="phone-frame">
@@ -162,7 +162,7 @@
     </section>
 
     <section class="section-block" aria-labelledby="features-heading">
-      <h2 id="features-heading">Funktionen im Überblick (v1.17.0)</h2>
+      <h2 id="features-heading">Funktionen im Überblick (v1.17.3)</h2>
       <div class="grid-3">
         <article class="card">
           <h3>3-Zonen-Orientierungslogik</h3>
@@ -179,7 +179,7 @@
         <article class="card">
           <h3>Scanner, OCR &amp; durchsuchbare PDFs</h3>
           <p>
-            On-Device Dokumenten-Scanner (automatisches Freistellen, Entzerren &amp; Schattenentfernung), lokale ML-Kit-OCR für Datum/Praxis/Betrag sowie Bündelung in kompakte, durchsuchbare A4-PDFs.
+            On-Device Dokumenten-Scanner (inkl. Kamera-Fallback, automatischem Freistellen, Entzerren &amp; Schattenentfernung), hochauflösendes lokales PDF-Rendering (bis 2800 px mit Kontrast-Durchlauf), <code>%PDF</code>-Header-Erkennung sowie kompakte, durchsuchbare A4-PDFs.
           </p>
         </article>
         <article class="card">
@@ -197,7 +197,7 @@
         <article class="card">
           <h3>Opt-in Drive-Sync &amp; Komplettlöschung</h3>
           <p>
-            Ohne Anmeldung zu 100 % offline. Optionales Backup nur über den engen Scope <code>drive.file</code> im eigenen Ordner <code>PKV-Monkey/</code> – inklusive Einzelpersonen-Restore und vollständiger Lokal-+Cloud-Löschung.
+            Ohne Anmeldung zu 100 % offline. Optionales Backup nur über den engen Scope <code>drive.file</code> im eigenen Ordner <code>PKV-Monkey/</code> – inklusive mehrseitiger Wiederherstellung (erkennt auch ältere Sicherungsordner), E-Mail-Vorlagen und vollständiger Lokal-+Cloud-Löschung.
           </p>
         </article>
       </div>
@@ -207,11 +207,11 @@
       <h2 id="tech-heading">Technische Angaben &amp; Google Play Store</h2>
       <div class="prose-card">
         <ul>
-          <li><strong>App-Name &amp; ID:</strong> PKV Monkey (<code>com.seascript.pkvmonkey</code>), Version 1.17.0 (Build 18)</li>
+          <li><strong>App-Name &amp; ID:</strong> PKV Monkey (<code>com.seascript.pkvmonkey</code>), Version 1.17.3 (Build 22)</li>
           <li><strong>Store-Kategorie &amp; Preismodell:</strong> Finanzen (reine Kosten-, Beleg- und Erstattungs-Verwaltung) · kostenlos, keine Werbung, keine In-App-Käufe</li>
           <li><strong>Zielgruppe:</strong> Erwachsene ab 18 Jahren (Vertrags- und Belegverwaltung für Privatversicherte)</li>
-          <li><strong>Plattform &amp; Stack:</strong> Android 8.0+ (<code>minSdk 26</code>, <code>targetSdk 37</code>), Kotlin, Jetpack Compose, Material 3 (inkl. Android-13+-Themed-Icons), Room SQLite, Retrofit/OkHttp (Query-Logging deaktiviert), Kotlinx Serialization, Google ML Kit (Document Scanner &amp; On-Device Text Recognition), Android Credential Manager / Google Play Services Auth</li>
-          <li><strong>Deklarierte Berechtigungen:</strong> Nur <code>INTERNET</code> und <code>ACCESS_NETWORK_STATE</code> (ausschließlich für optionales Google Sign-In und Google-Drive-Sync) sowie ein eng begrenztes <code>&lt;queries&gt;</code>-Element zur lokalen Auswahl installierter E-Mail-Apps bei aktiver E-Mail-Option. Keine Standort-, Kamera-, Kontakt-, Telefon-, Mikrofon- oder Speicher-Berechtigungen.</li>
+          <li><strong>Plattform &amp; Stack:</strong> Android 8.0+ (<code>minSdk 26</code>, <code>targetSdk 37</code>), Kotlin, Jetpack Compose, Material 3 (inkl. Android-13+-Themed-Icons), Room SQLite, Retrofit/OkHttp (Query-Logging deaktiviert), Kotlinx Serialization, Google ML Kit (Document Scanner &amp; On-Device Text Recognition, R8-abgesichert), Android Credential Manager / Google Play Services Auth</li>
+          <li><strong>Deklarierte Berechtigungen:</strong> Optionale Laufzeitberechtigung <code>CAMERA</code> (<code>android.hardware.camera</code> <code>required="false"</code>, nur für lokales Beleg-Fotografieren / Kamera-Fallback; Import funktioniert auch ohne), sowie <code>INTERNET</code> und <code>ACCESS_NETWORK_STATE</code> (nur für optionales Google Sign-In und Drive-Sync) plus eng begrenzte <code>&lt;queries&gt;</code>-Elemente für lokale Kamera- und E-Mail-Apps. Keine Standort-, Kontakt-, Telefon-, Mikrofon- oder Speicher-Berechtigungen.</li>
           <li><strong>Datenhärtung:</strong> Strukturierte Daten in Room SQLite; PDF-Belege ausschließlich im privaten App-Ordner (<code>filesDir/belege</code>); automatische Android-Cloud-Backups und Geräte-Transfers sind per <code>android:allowBackup="false"</code>, <code>backup_rules.xml</code> und <code>data_extraction_rules.xml</code> deaktiviert.</li>
         </ul>
         <div class="notice-box notice-box--amber">

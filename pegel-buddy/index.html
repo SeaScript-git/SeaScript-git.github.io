@@ -57,7 +57,7 @@
           <div class="app-card-head">
             <img src="../assets/icons/pegel-buddy.svg" alt="Pegel Buddy App Icon" class="app-icon app-icon--lg" width="72" height="72">
             <div>
-              <span class="badge badge--amber">Beta Testers Wanted · Version 1.0.0 (Build 1)</span>
+              <span class="badge badge--amber">Beta Testers Wanted · Version 1.0.2 (Build 14)</span>
               <h1 id="main-content" tabindex="-1">Pegel Buddy</h1>
               <p class="app-meta">Package: <code>com.seascript.pegelbuddy</code> · Free, Ad-Free &amp; 100% Open Data</p>
             </div>
@@ -117,7 +117,7 @@
 
     <section class="section-block" aria-labelledby="shots-heading">
       <h2 id="shots-heading">App Screenshots</h2>
-      <p class="section-lead">Live dashboard views from Pegel Buddy v1.0.0 displaying real-time Lake Constance water level, historical classification, water balance, and bridge clearances.</p>
+      <p class="section-lead">Live dashboard views from Pegel Buddy v1.0.2 displaying real-time Lake Constance water level, historical classification, water balance, and bridge clearances.</p>
       <div class="grid-2">
         <figure class="shot-card">
           <div class="phone-frame">
@@ -149,7 +149,7 @@
     </section>
 
     <section class="section-block" aria-labelledby="features-heading">
-      <h2 id="features-heading">Key Features (v1.0.0)</h2>
+      <h2 id="features-heading">Key Features (v1.0.2)</h2>
       <div class="grid-3">
         <article class="card">
           <h3>Dynamic Pegel Buddy</h3>
@@ -178,13 +178,13 @@
         <article class="card">
           <h3>Weather &amp; Storm Alerts</h3>
           <p>
-            Regional DWD wind and storm warning levels (West / Central / East Lake Constance), air temperature, feels-like temperature, and wind speed via BrightSky – queried using fixed lake coordinates without accessing your GPS location.
+            Regional DWD wind and storm warning levels (West / Central / East Lake Constance incl. timeframes, pre-warnings, fog warnings &amp; visibility, with expired/false alerts filtered), air temperature, feels-like temperature, and wind speed via BrightSky – queried using fixed lake coordinates without GPS access.
           </p>
         </article>
         <article class="card">
           <h3>1×1 &amp; Responsive Widgets</h3>
           <p>
-            1×1 Slim widget and responsive Standard widget (2×1, 2×2, 4×2+) built with Jetpack Glance, featuring optional 100% transparent mode, automatic Light/Dark/Battery Saver contrast, first-launch station picker, and an optional silent live lock-screen view.
+            1×1 Slim widget and responsive Standard widget (2×1, 2×2, 4×2+) built with Jetpack Glance, featuring selectable large-widget modules (Level Statistics, Storm Warning, Weather &amp; Visibility), separated tap targets (Android 15–17), optional 100% transparent mode, Light/Dark/Battery Saver contrast, reorderable dashboard sections, and a silent live lock-screen view.
           </p>
         </article>
       </div>
@@ -194,11 +194,11 @@
       <h2 id="tech-heading">Technical Specifications</h2>
       <div class="prose-card">
         <ul>
-          <li><strong>App Name &amp; ID:</strong> Pegel Buddy (<code>com.seascript.pegelbuddy</code>), Version 1.0.0 (Build 1)</li>
-          <li><strong>Platform &amp; Stack:</strong> Android 8.0+ (<code>minSdk 26</code>, <code>targetSdk 37</code>), Kotlin, Jetpack Compose, Material 3, Jetpack Glance, WorkManager, OkHttp, Jetpack DataStore</li>
+          <li><strong>App Name &amp; ID:</strong> Pegel Buddy (<code>com.seascript.pegelbuddy</code>), Version 1.0.2 (Build 14)</li>
+          <li><strong>Platform &amp; Stack:</strong> Android 8.0+ (<code>minSdk 26</code>, <code>targetSdk 37</code>), Kotlin, Jetpack Compose, Material 3, Jetpack Glance, WorkManager (battery-aware sync with <code>RequiresBatteryNotLow</code> &amp; Doze batching), OkHttp, Jetpack DataStore, Predictive Back &amp; R8 optimization</li>
           <li><strong>Declared Permissions:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, optional <code>POST_NOTIFICATIONS</code> (for low-water push alerts &amp; silent live notification). No location (GPS) permission.</li>
           <li><strong>Security &amp; Backup Hardening:</strong> Strict HTTPS-only via <code>network_security_config.xml</code> (<code>cleartextTrafficPermitted="false"</code>); cloud backup and device transfer disabled via <code>android:allowBackup="false"</code>, <code>data_extraction_rules.xml</code>, and <code>backup_rules.xml</code>.</li>
-          <li><strong>Languages:</strong> German &amp; English (with one-time station selection on first launch).</li>
+          <li><strong>Languages:</strong> German &amp; English via Android per-app language settings (<code>locales_config.xml</code>, with one-time station selection on first launch).</li>
         </ul>
       </div>
     </section>
